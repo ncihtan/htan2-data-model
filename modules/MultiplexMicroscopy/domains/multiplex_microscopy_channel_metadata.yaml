@@ -118,7 +118,7 @@ enums:
         description: Tin
       "Sb":
         description: Antimony
-      "Te":
+      "Te":  # codespell:ignore te
         description: Tellurium
       "I":
         description: Iodine
@@ -134,7 +134,7 @@ enums:
         description: Cerium
       "Pr":
         description: Praseodymium
-      "Nd":
+      "Nd":  # codespell:ignore nd
         description: Neodymium
       "Pm":
         description: Promethium

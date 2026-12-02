@@ -5,7 +5,12 @@ repos:
       - id: black
   
   - repo: https://github.com/codespell-project/codespell
-    # Configuration for codespell is in .pre-commit-config.yaml
+    # Configuration for codespell is in pyproject.toml
     rev: v2.4.3
     hooks:
     - id: codespell
+      additional_dependencies:
+      - tomli; python_version<'3.11'
+      # Mirror central skip patterns: pre-commit passes files explicitly,
+      # which bypasses codespell's own skip handling.
+      exclude: '^(_build/|site/|docs/|JSON_Schemas/|archive/|modules/[^/]+/src/|.*/(icd10_disease_enum|icdo3_morphology_enum|ncit_[^/]*|uberon_tissues|gene_symbols|antineoplastic_agent_enum)\.yaml$)'

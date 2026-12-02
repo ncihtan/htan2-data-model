@@ -61,7 +61,11 @@ extend-exclude = '''
 
 [tool.codespell]
 # Ref: https://github.com/codespell-project/codespell#using-a-config-file
-skip = '.git,.gitignore,.gitattributes,*.svg,*.lock,*.css,*.min.*'
+# Skip generated artifacts (_build, site, docs/ from scripts/generate_table_docs.py,
+# JSON_Schemas, modules/*/src), retired archive/, and enum files with text copied
+# verbatim from external vocabularies (NCIt, ICD-10, ICD-O-3, UBERON, HGNC)
+skip = '.git,.git-meta,.gitignore,.gitattributes,.*cache,.venv,.tox,.eggs,*.egg-info,__pycache__,*.svg,*.lock,*.css,*.min.*,_build,site,./docs,JSON_Schemas,archive,./modules/*/src,*/icd10_disease_enum.yaml,*/icdo3_morphology_enum.yaml,*/ncit_*.yaml,*/uberon_tissues.yaml,*/gene_symbols.yaml,*/antineoplastic_agent_enum.yaml'
 check-hidden = true
 # ignore-regex = ''
-# ignore-words-list = ''
+# infarction - medical term (e.g. myocardial infarction)
+ignore-words-list = 'infarction'
