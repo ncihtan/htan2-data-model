@@ -1852,7 +1852,7 @@ enums:
       Post infusion 60 mins:
         description: Post infusion 60 mins
       Post neoadjuvant chemotherapy:
-        description: 'Post; occuring after.: Treatment designed to be used as a first
+        description: 'Post; occurring after.: Treatment designed to be used as a first
           step toward shrinking the cancer and in evaluating response to drugs and
           other agents. Induction therapy is followed by additional therapy to eliminate
           whatever cancer remains.'

@@ -206,7 +206,7 @@ classes:
         required: false
         multivalued: true
         title: "Therapeutic Agents"
-        description: The NCit Preferred Name(s) of the Therapeutic agent(s), as dervied from https://evs.nci.nih.gov/ftp1/NCI_Thesaurus/Drug_or_Substance/Antineoplastic_Agent.xls (caDSR:14913015) (Aligns to CDRC Standard CDE)
+        description: The NCit Preferred Name(s) of the Therapeutic agent(s), as derived from https://evs.nci.nih.gov/ftp1/NCI_Thesaurus/Drug_or_Substance/Antineoplastic_Agent.xls (caDSR:14913015) (Aligns to CDRC Standard CDE)
         slot_uri: caDSR:14913015
       THERAPY_ANATOMIC_SITE_UBERON_CODE:
         range: tissue_or_organ_of_origin_uberon_enum
